@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "id": "e5def3cd-68f7-4688-b5be-512536f9a5ae",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "listenerId": "e5def3cd-68f7-4688-b5be-512536f9a5ae",
+    "public": false,
+    "description": "Called by the Spitfire or Hurricane player app\u0027s display-name form to save a player\u0027s display name.",
+    "apiKeys": [
+      {
+        "name": "toca.app.8d3f2a61-4c7e-4b9a-a1d2-6e5f7c8b9a01",
+        "expirationDate": "2100-01-01T00:00:00Z",
+        "key": "703b5e65-f294-423b-8e00-9dad8a2c86a6"
+      }
+    ],
+    "inputs": [
+      {
+        "key": "appUserId",
+        "type": "String",
+        "value": ""
+      },
+      {
+        "key": "displayName",
+        "type": "String",
+        "value": ""
+      }
+    ],
+    "workflowId": "761680df-0178-42a3-a0b7-e2404773a488",
+    "deactivated": false,
+    "workspaceId": "3cc9288a-1ebc-4fd2-8007-7e7dcd9a737d",
+    "resourceId": "e5def3cd-68f7-4688-b5be-512536f9a5ae",
+    "name": "sh-save-display-name"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "key": "player",
+  "after": "updated",
+  "column": {
+    "name": "player",
+    "label": "Player",
+    "type": "tableV3:Players",
+    "isPrimaryKey": false,
+    "foreignKeyTable": "01a2416d-6451-768b-b9b7-c4971b3090f5",
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false
+    },
+    "onDeleteOperation": "None"
+  }
+}

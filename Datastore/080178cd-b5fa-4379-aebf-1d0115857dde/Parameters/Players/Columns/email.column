@@ -1,0 +1,14 @@
+{
+  "key": "email",
+  "after": "appUserId",
+  "column": {
+    "name": "email",
+    "label": "Email",
+    "type": "string",
+    "isPrimaryKey": false,
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "key": "revealedAnswer",
+  "after": "revealed",
+  "column": {
+    "name": "revealedAnswer",
+    "label": "Revealed answer",
+    "type": "string",
+    "isPrimaryKey": false,
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false
+    }
+  }
+}

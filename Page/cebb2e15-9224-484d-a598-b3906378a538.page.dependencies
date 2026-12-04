@@ -1,0 +1,73 @@
+{
+  "dependencies": {
+    "componentDetails": [
+      {
+        "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
+        "name": "Flex Layout",
+        "version": "0.0.6"
+      },
+      {
+        "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
+        "name": "Text",
+        "version": "0.0.9"
+      },
+      {
+        "definitionId": "e7abd515-c6af-40e6-8572-2e1e253c3861",
+        "name": "Logout Button",
+        "version": "0.0.8"
+      },
+      {
+        "definitionId": "0579aaff-8a98-477c-99b9-8e7b385d486f",
+        "name": "Repeating Layout",
+        "version": "1.2.1"
+      },
+      {
+        "definitionId": "360bbd49-b840-46f6-a2b9-347a953cb6cf",
+        "name": "Conditional content",
+        "version": "0.1.0"
+      },
+      {
+        "definitionId": "04d449e8-2206-4659-8337-40c3192f2be9",
+        "name": "Button",
+        "version": "0.0.6"
+      },
+      {
+        "definitionId": "3eb8ab66-7732-4ed0-8ee4-debad9ff24db",
+        "name": "Image",
+        "version": "1.1.1"
+      }
+    ],
+    "appActionsDetails": [
+      {
+        "definitionId": "f6764203-d4e9-472e-bfc0-3d25fa029168",
+        "name": "Get Table Information",
+        "version": "1.1.0"
+      },
+      {
+        "definitionId": "f5371ec5-484b-4ab9-a4b8-5f4c5b505a9f",
+        "name": "Delete Table Rows By Query",
+        "version": "1.1.0"
+      },
+      {
+        "definitionId": "29ea6802-ec94-4706-8a18-1a7ffe7248ad",
+        "name": "Update Table Rows by Query",
+        "version": "1.1.0"
+      },
+      {
+        "definitionId": "959928f0-7400-4fd7-a46b-e24b011cdf9c",
+        "name": "Snackbar notification",
+        "version": "0.0.3"
+      },
+      {
+        "definitionId": "6710a202-fff2-46ee-9359-4b5e65929f9f",
+        "name": "Execute JavaScript",
+        "version": "1.0.4"
+      },
+      {
+        "definitionId": "f627d21d-c920-4ca5-8297-4f7bf4467b0e",
+        "name": "Confirmation dialog",
+        "version": "0.0.2"
+      }
+    ]
+  }
+}

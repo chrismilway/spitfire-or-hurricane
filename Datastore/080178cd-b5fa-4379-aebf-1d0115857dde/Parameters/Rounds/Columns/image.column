@@ -1,0 +1,14 @@
+{
+  "key": "image",
+  "after": "roundNumber",
+  "column": {
+    "name": "image",
+    "label": "Image",
+    "type": "image",
+    "isPrimaryKey": false,
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false
+    }
+  }
+}

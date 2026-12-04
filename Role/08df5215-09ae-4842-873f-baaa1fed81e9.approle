@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "id": "08df5215-09ae-4842-873f-baaa1fed81e9",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "appId": "6b12cc52e357f2c8a107af0a",
+    "description": "Runs the Spitfire or Hurricane game",
+    "permissions": [
+      {
+        "resourceId": "cebb2e15-9224-484d-a598-b3906378a538",
+        "resourceType": "AppPage",
+        "permissions": [
+          "Read"
+        ]
+      }
+    ],
+    "workspaceId": "3cc9288a-1ebc-4fd2-8007-7e7dcd9a737d",
+    "resourceId": "08df5215-09ae-4842-873f-baaa1fed81e9",
+    "name": "Administrator"
+  }
+}

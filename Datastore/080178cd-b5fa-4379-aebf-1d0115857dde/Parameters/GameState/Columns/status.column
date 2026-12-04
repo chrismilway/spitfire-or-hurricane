@@ -1,0 +1,15 @@
+{
+  "key": "status",
+  "after": "updated",
+  "column": {
+    "name": "status",
+    "label": "Status",
+    "type": "string",
+    "defaultValue": "lobby",
+    "isPrimaryKey": false,
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false
+    }
+  }
+}

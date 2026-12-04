@@ -1,0 +1,8 @@
+{
+  "name": "appUserId",
+  "columns": {
+    "appUserId": "Ascending"
+  },
+  "unique": true,
+  "type": "BTree"
+}

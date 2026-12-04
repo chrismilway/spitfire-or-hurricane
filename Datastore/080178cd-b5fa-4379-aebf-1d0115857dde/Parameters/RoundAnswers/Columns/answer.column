@@ -1,0 +1,14 @@
+{
+  "key": "answer",
+  "after": "roundNumber",
+  "column": {
+    "name": "answer",
+    "label": "Answer (spitfire or hurricane)",
+    "type": "string",
+    "isPrimaryKey": false,
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false
+    }
+  }
+}

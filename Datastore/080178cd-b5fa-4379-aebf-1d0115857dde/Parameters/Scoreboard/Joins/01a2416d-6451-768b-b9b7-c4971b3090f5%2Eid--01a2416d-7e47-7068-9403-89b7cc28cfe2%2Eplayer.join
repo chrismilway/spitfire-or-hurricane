@@ -1,0 +1,14 @@
+{
+  "join": {
+    "kind": "left join",
+    "joinType": 0,
+    "toTableId": "01a2416d-7e47-7068-9403-89b7cc28cfe2",
+    "fromJoin": "01a2416d-6451-768b-b9b7-c4971b3090f5.id",
+    "fromJoinTable": "01a2416d-6451-768b-b9b7-c4971b3090f5",
+    "fromJoinTableCol": "id",
+    "toJoin": "01a2416d-7e47-7068-9403-89b7cc28cfe2.player",
+    "toJoinTable": "01a2416d-7e47-7068-9403-89b7cc28cfe2",
+    "toJoinTableCol": "player",
+    "toSql": "left join \u006001a2416d-7e47-7068-9403-89b7cc28cfe2\u0060 ON (\u006001a2416d-6451-768b-b9b7-c4971b3090f5\u0060.\u0060id\u0060 = \u006001a2416d-7e47-7068-9403-89b7cc28cfe2\u0060.\u0060player\u0060) "
+  }
+}

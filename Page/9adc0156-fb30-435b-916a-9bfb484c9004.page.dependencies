@@ -1,0 +1,31 @@
+{
+  "dependencies": {
+    "componentDetails": [
+      {
+        "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
+        "name": "Flex Layout",
+        "version": "0.0.6"
+      },
+      {
+        "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
+        "name": "Text",
+        "version": "0.0.9"
+      },
+      {
+        "definitionId": "cfe16000-b20d-488e-b9a6-17e3123cbf36",
+        "name": "Form Layout",
+        "version": "1.3.2"
+      },
+      {
+        "definitionId": "3ffb8552-bd8f-4059-9c96-1f1c1b0af125",
+        "name": "Text Field",
+        "version": "0.1.2"
+      },
+      {
+        "definitionId": "d61cd236-8331-4bf5-b38e-ba5785daf28a",
+        "name": "Submit Button",
+        "version": "0.1.2"
+      }
+    ]
+  }
+}

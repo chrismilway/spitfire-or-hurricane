@@ -1,0 +1,15 @@
+{
+  "key": "revealed",
+  "after": "currentRound",
+  "column": {
+    "name": "revealed",
+    "label": "Revealed",
+    "type": "boolean",
+    "defaultValue": false,
+    "isPrimaryKey": false,
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false
+    }
+  }
+}

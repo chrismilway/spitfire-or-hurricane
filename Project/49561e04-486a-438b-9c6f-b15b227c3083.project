@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "id": "49561e04-486a-438b-9c6f-b15b227c3083",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "projectId": "49561e04-486a-438b-9c6f-b15b227c3083",
+    "description": "Automations for the Spitfire or Hurricane apps, such as saving a player\u0027s display name.",
+    "deactivated": false,
+    "actionGroups": [],
+    "workspaceId": "3cc9288a-1ebc-4fd2-8007-7e7dcd9a737d",
+    "resourceId": "49561e04-486a-438b-9c6f-b15b227c3083",
+    "name": "Spitfire or Hurricane game"
+  }
+}

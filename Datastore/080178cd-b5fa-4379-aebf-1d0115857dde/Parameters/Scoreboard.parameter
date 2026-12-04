@@ -1,0 +1,27 @@
+{
+  "datastoreId": "080178cd-b5fa-4379-aebf-1d0115857dde",
+  "uuid": "01a2416d-d136-7257-b7e4-5f1ce65572e8",
+  "key": "Scoreboard",
+  "type": "View",
+  "view": {
+    "uuid": "283c17c1-b81a-4e4c-94d6-25fd365db2fe",
+    "query": [
+      {
+        "field": "01a2416d-6451-768b-b9b7-c4971b3090f5.displayName",
+        "operator": "IS NOT",
+        "value": null
+      }
+    ],
+    "name": "Scoreboard",
+    "tableId": "01a2416d-6451-768b-b9b7-c4971b3090f5",
+    "groupBy": [
+      {
+        "value": "$$01a2416d-6451-768b-b9b7-c4971b3090f5.id$$"
+      },
+      {
+        "value": "$$01a2416d-6451-768b-b9b7-c4971b3090f5.displayName$$"
+      }
+    ],
+    "having": null
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "after": "displayName",
+  "column": {
+    "name": "score",
+    "value": "SUM(IF($$01a2416d-7e47-7068-9403-89b7cc28cfe2.isCorrect$$ = 1, 1, 0))",
+    "label": "Score"
+  }
+}

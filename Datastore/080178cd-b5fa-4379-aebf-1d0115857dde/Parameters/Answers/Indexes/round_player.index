@@ -1,0 +1,9 @@
+{
+  "name": "round_player",
+  "columns": {
+    "roundNumber": "Ascending",
+    "playerUserId": "Ascending"
+  },
+  "unique": true,
+  "type": "BTree"
+}

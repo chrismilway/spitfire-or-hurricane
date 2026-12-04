@@ -1,0 +1,14 @@
+{
+  "key": "appUserId",
+  "after": "updated",
+  "column": {
+    "name": "appUserId",
+    "label": "App user id",
+    "type": "string",
+    "isPrimaryKey": false,
+    "constraints": {
+      "isUnique": true,
+      "isNotNull": false
+    }
+  }
+}

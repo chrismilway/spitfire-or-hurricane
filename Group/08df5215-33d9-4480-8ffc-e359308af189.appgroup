@@ -1,0 +1,17 @@
+{
+  "metadata": {
+    "id": "08df5215-33d9-4480-8ffc-e359308af189",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "appId": "6b12cc52e357f2c8a107af0a",
+    "description": "Game administrators",
+    "roleIds": [
+      "08df5215-09ae-4842-873f-baaa1fed81e9"
+    ],
+    "workspaceId": "3cc9288a-1ebc-4fd2-8007-7e7dcd9a737d",
+    "resourceId": "08df5215-33d9-4480-8ffc-e359308af189",
+    "name": "Administrators"
+  }
+}

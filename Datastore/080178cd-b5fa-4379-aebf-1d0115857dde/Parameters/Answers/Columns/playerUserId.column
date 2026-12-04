@@ -1,0 +1,14 @@
+{
+  "key": "playerUserId",
+  "after": "player",
+  "column": {
+    "name": "playerUserId",
+    "label": "Player app user id",
+    "type": "string",
+    "isPrimaryKey": false,
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false
+    }
+  }
+}

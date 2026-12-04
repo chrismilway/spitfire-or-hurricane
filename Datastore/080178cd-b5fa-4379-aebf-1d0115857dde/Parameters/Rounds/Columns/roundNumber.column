@@ -1,0 +1,14 @@
+{
+  "key": "roundNumber",
+  "after": "updated",
+  "column": {
+    "name": "roundNumber",
+    "label": "Round number",
+    "type": "number",
+    "isPrimaryKey": false,
+    "constraints": {
+      "isUnique": true,
+      "isNotNull": false
+    }
+  }
+}

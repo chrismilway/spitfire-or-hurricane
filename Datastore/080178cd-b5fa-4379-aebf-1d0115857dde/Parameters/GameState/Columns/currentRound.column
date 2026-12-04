@@ -1,0 +1,15 @@
+{
+  "key": "currentRound",
+  "after": "status",
+  "column": {
+    "name": "currentRound",
+    "label": "Current round",
+    "type": "number",
+    "defaultValue": 1,
+    "isPrimaryKey": false,
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false
+    }
+  }
+}

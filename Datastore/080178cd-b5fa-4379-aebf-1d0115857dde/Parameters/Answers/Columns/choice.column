@@ -1,0 +1,14 @@
+{
+  "key": "choice",
+  "after": "roundNumber",
+  "column": {
+    "name": "choice",
+    "label": "Choice",
+    "type": "string",
+    "isPrimaryKey": false,
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false
+    }
+  }
+}

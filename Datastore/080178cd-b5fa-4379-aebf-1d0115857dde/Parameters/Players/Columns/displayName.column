@@ -1,0 +1,14 @@
+{
+  "key": "displayName",
+  "after": "email",
+  "column": {
+    "name": "displayName",
+    "label": "Display name",
+    "type": "string",
+    "isPrimaryKey": false,
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false
+    }
+  }
+}

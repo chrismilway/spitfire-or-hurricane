@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "actionDetails": [
+      {
+        "definitionId": "fdd08e37-33d1-43b7-8fb8-43391d375ab0",
+        "name": "Update Table Rows",
+        "version": "5.0.1"
+      }
+    ]
+  }
+}

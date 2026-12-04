@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "id": "080178cd-b5fa-4379-aebf-1d0115857dde",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "2.0.0"
+  },
+  "content": {
+    "uuid": "080178cd-b5fa-4379-aebf-1d0115857dde",
+    "description": "Players, rounds, answers and game state for the Spitfire or Hurricane quiz",
+    "datastoreType": "Internal",
+    "workspaceId": "3cc9288a-1ebc-4fd2-8007-7e7dcd9a737d",
+    "resourceId": "080178cd-b5fa-4379-aebf-1d0115857dde",
+    "name": "Spitfire or Hurricane game"
+  }
+}

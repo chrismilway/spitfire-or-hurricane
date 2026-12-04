@@ -1,0 +1,106 @@
+{
+  "metadata": {
+    "id": "9acc0257-86e5-4d40-ae45-6f9e6d3ff5c5",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "projectId": "49561e04-486a-438b-9c6f-b15b227c3083",
+    "description": "Sets displayName on the Players row whose appUserId matches the signed-in player.",
+    "botIds": [],
+    "version": 1,
+    "actions": [
+      {
+        "name": "Update player display name",
+        "type": "TableUpdateRow",
+        "version": "5.0.1",
+        "originId": "e9b901af-a567-5e8f-b29e-e27a4ba44860",
+        "actionId": "c1f7e0a2-6b1d-4f3e-9a2c-5d8e7f601a11",
+        "actionDefinitionActionId": "fdd08e37-33d1-43b7-8fb8-43391d375ab0",
+        "disabled": false,
+        "created": "0001-01-01T00:00:00Z",
+        "updated": "0001-01-01T00:00:00Z",
+        "isDeactivated": false,
+        "parameters": [
+          {
+            "key": "table",
+            "type": "TableV3",
+            "value": "\u0022\u00A3\u00A3!080178cd-b5fa-4379-aebf-1d0115857dde:Players\u00A3\u00A3\u0022"
+          },
+          {
+            "key": "queryString",
+            "type": "Query",
+            "value": "[{\u0022field\u0022:\u0022appUserId\u0022,\u0022operator\u0022:\u0022=\u0022,\u0022value\u0022:\u0022$$appUserId$$\u0022}]"
+          },
+          {
+            "key": "updateValues",
+            "type": "Record",
+            "value": "{\u0022displayName\u0022:\u0022$$displayName$$\u0022}"
+          },
+          {
+            "key": "timeout",
+            "type": "Number",
+            "value": "30000"
+          },
+          {
+            "key": "errorOnTimeout",
+            "type": "Boolean",
+            "value": "true"
+          },
+          {
+            "key": "failOnError",
+            "type": "Boolean",
+            "value": "true"
+          },
+          {
+            "key": "redacted",
+            "type": "Boolean",
+            "value": "false"
+          }
+        ],
+        "actions": [],
+        "context": [],
+        "tables": [],
+        "lists": [],
+        "variableMappings": [],
+        "variables": [],
+        "results": [],
+        "logs": [],
+        "status": 0,
+        "breakPoint": "None"
+      }
+    ],
+    "variableMappings": [
+      {
+        "actionResult": "appUserId",
+        "variableName": "appUserId",
+        "type": "String"
+      },
+      {
+        "actionResult": "displayName",
+        "variableName": "displayName",
+        "type": "String"
+      }
+    ],
+    "outputMappings": [
+      {
+        "outputName": "result",
+        "dataChip": "$$c1f7e0a2-6b1d-4f3e-9a2c-5d8e7f601a11:result$$",
+        "type": "String"
+      }
+    ],
+    "metaData": [
+      {
+        "key": "inputs",
+        "type": "Array\u003CParameter\u003E",
+        "value": "[{\u0022key\u0022:\u0022appUserId\u0022,\u0022type\u0022:\u0022String\u0022,\u0022value\u0022:null},{\u0022key\u0022:\u0022displayName\u0022,\u0022type\u0022:\u0022String\u0022,\u0022value\u0022:null}]"
+      }
+    ],
+    "deleted": false,
+    "activityServiceType": "Stateless",
+    "migratedToBotUuid": false,
+    "workspaceId": "3cc9288a-1ebc-4fd2-8007-7e7dcd9a737d",
+    "resourceId": "9acc0257-86e5-4d40-ae45-6f9e6d3ff5c5",
+    "name": "Save display name"
+  }
+}

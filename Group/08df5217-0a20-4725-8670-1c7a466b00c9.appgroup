@@ -1,0 +1,17 @@
+{
+  "metadata": {
+    "id": "08df5217-0a20-4725-8670-1c7a466b00c9",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "appId": "6b12cc52e357f2c8a107af09",
+    "description": "Everyone who plays the game",
+    "roleIds": [
+      "08df5216-f805-4da7-833f-8e5a52c5f652"
+    ],
+    "workspaceId": "3cc9288a-1ebc-4fd2-8007-7e7dcd9a737d",
+    "resourceId": "08df5217-0a20-4725-8670-1c7a466b00c9",
+    "name": "Players"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "key": "isCorrect",
+  "after": "choice",
+  "column": {
+    "name": "isCorrect",
+    "label": "Is correct",
+    "type": "boolean",
+    "defaultValue": false,
+    "isPrimaryKey": false,
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false
+    }
+  }
+}
