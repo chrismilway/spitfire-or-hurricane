@@ -50,6 +50,11 @@
         "definitionId": "efb2e314-e281-45ce-9883-e7162a3164f0",
         "name": "Positional Wrapper",
         "version": "0.0.3"
+      },
+      {
+        "definitionId": "f9ccf6b0-cf02-47ed-a431-62e039cbbe5d",
+        "name": "Icon",
+        "version": "0.1.1"
       }
     ],
     "appActionsDetails": [

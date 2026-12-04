@@ -783,8 +783,6 @@
           },
           "slots": {
             "root": [
-              "fbe4baa1-1b4a-4247-829a-478077a00774",
-              "a95074a4-0386-4392-b92c-8a6b6179af61",
               "b7d7231e-3f05-4c3b-bc0a-8b4c10f68796"
             ]
           },
@@ -797,12 +795,11 @@
         "b7d7231e-3f05-4c3b-bc0a-8b4c10f68796": {
           "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
           "id": "b7d7231e-3f05-4c3b-bc0a-8b4c10f68796",
-          "name": "Lobby card",
           "options": {
             "align": "stretch",
             "justify": "start",
             "direction": 1,
-            "spaceBetween": 3
+            "spaceBetween": 10
           },
           "slots": {
             "root": [
@@ -812,15 +809,10 @@
           },
           "slotProps": {},
           "classes": {
-            "root": [
-              "p-4"
-            ]
+            "root": []
           },
-          "style": {
-            "borderRadius": "2px",
-            "backgroundColor": "#263140",
-            "border": "1px solid #34404F"
-          }
+          "style": {},
+          "name": "Lobby column"
         },
         "de372c53-86f1-4cec-bc1f-798a678ef44b": {
           "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
@@ -828,7 +820,7 @@
           "name": "Waiting text",
           "options": {
             "value": {
-              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022Waiting for the game to start\\u2026\u0022, \u0022type\u0022: \u0022header-five\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 30, \u0022style\u0022: \u0022BOLD\u0022}], \u0022entityRanges\u0022: [], \u0022data\u0022: {\u0022alignment\u0022: \u0022center\u0022}}, {\u0022key\u0022: \u0022b1\u0022, \u0022text\u0022: \u0022Players who have joined:\u0022, \u0022type\u0022: \u0022unstyled\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [], \u0022entityRanges\u0022: [], \u0022data\u0022: {\u0022alignment\u0022: \u0022center\u0022}}], \u0022entityMap\u0022: {}}",
+              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022Waiting for other players\u0022, \u0022type\u0022: \u0022header-six\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 25, \u0022style\u0022: \u0022BOLD\u0022}], \u0022entityRanges\u0022: [], \u0022data\u0022: {\u0022alignment\u0022: \u0022left\u0022}}], \u0022entityMap\u0022: {}}",
               "fonts": []
             },
             "maxWidth": "",
@@ -870,21 +862,26 @@
               "id": "01a2416d-6451-768b-b9b7-c4971b3090f5",
               "name": "Players",
               "subscribeToChanges": true,
-              "query": [
-                {
-                  "field": "displayName",
-                  "operator": "IS NOT",
-                  "value": null,
-                  "caseSensitive": false
-                }
-              ],
               "offset": 0,
               "limit": 500,
               "isView": false,
               "orderColumn": "created",
-              "orderBy": "asc"
+              "orderBy": "asc",
+              "query": [
+                {
+                  "field": "displayName",
+                  "operator": "IS NOT",
+                  "caseSensitive": false
+                },
+                {
+                  "field": "displayName",
+                  "operator": "!=",
+                  "value": "",
+                  "caseSensitive": false,
+                  "andor": "AND"
+                }
+              ]
             },
-            "emptyText": "No players yet",
             "display": "block",
             "columns": {
               "xs": 12
@@ -892,7 +889,6 @@
             "direction": "column",
             "justify": "flex-start",
             "alignment": "stretch",
-            "spacing": 1,
             "maxItems": -1,
             "sortContent": false,
             "sortDirection": "asc",
@@ -923,50 +919,15 @@
             "eventListenerSortName": "959e01c5-067f-4718-8a81-37f989661ecb_sort",
             "eventListenerSearchName": "959e01c5-067f-4718-8a81-37f989661ecb_search",
             "eventListenerFilterName": "959e01c5-067f-4718-8a81-37f989661ecb_filter",
-            "pageLimits": ""
+            "pageLimits": "",
+            "spacing": 1,
+            "emptyText": "No players yet"
           },
           "slots": {
             "template": [
-              "6cb0cbcb-235c-4dc1-bf30-27c811c0c0eb"
+              "2a1fbcab-60b8-464b-9b35-f0f9d016e20a"
             ]
           },
-          "slotProps": {},
-          "classes": {
-            "root": []
-          },
-          "style": {}
-        },
-        "6cb0cbcb-235c-4dc1-bf30-27c811c0c0eb": {
-          "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
-          "id": "6cb0cbcb-235c-4dc1-bf30-27c811c0c0eb",
-          "name": "Player name",
-          "options": {
-            "value": {
-              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022\\u2708\\ufe0f displayName\\u200b\u0022, \u0022type\u0022: \u0022unstyled\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [], \u0022entityRanges\u0022: [{\u0022offset\u0022: 3, \u0022length\u0022: 11, \u0022key\u0022: 0}], \u0022data\u0022: {\u0022alignment\u0022: \u0022center\u0022}}], \u0022entityMap\u0022: {\u00220\u0022: {\u0022type\u0022: \u0022DATACHIP\u0022, \u0022mutability\u0022: \u0022IMMUTABLE\u0022, \u0022data\u0022: {\u0022datachip\u0022: {\u0022type\u0022: \u0022context\u0022, \u0022sourceId\u0022: \u002201a2416d-6451-768b-b9b7-c4971b3090f5\u0022, \u0022sourceType\u0022: \u0022tableV3\u0022, \u0022key\u0022: \u0022displayName\u0022, \u0022kind\u0022: \u0022string\u0022, \u0022tableName\u0022: \u0022Players\u0022, \u0022subchip\u0022: \u0022\u0022}}}}}",
-              "fonts": []
-            },
-            "maxWidth": "",
-            "minWidth": "",
-            "palette": {
-              "name": "toca",
-              "colours": [
-                "#ffffff",
-                "#dcdcdc",
-                "#bbbbbb",
-                "#707070",
-                "#e91e63",
-                "#470e3b",
-                "#ad1457",
-                "#682e40",
-                "#880e4f",
-                "#1565C0",
-                "#6a1b9a",
-                "#551046"
-              ]
-            },
-            "eventListenerName": "6cb0cbcb-235c-4dc1-bf30-27c811c0c0eb_setValue"
-          },
-          "slots": {},
           "slotProps": {},
           "classes": {
             "root": []
@@ -1610,80 +1571,6 @@
               ]
             },
             "eventListenerName": "5b23cada-9c9c-4c63-808d-5b436ff616b7_setValue"
-          },
-          "slots": {},
-          "slotProps": {},
-          "classes": {
-            "root": []
-          },
-          "style": {}
-        },
-        "fbe4baa1-1b4a-4247-829a-478077a00774": {
-          "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
-          "id": "fbe4baa1-1b4a-4247-829a-478077a00774",
-          "name": "Title (lobby)",
-          "options": {
-            "value": {
-              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022Spitfire or Hurricane?\u0022, \u0022type\u0022: \u0022header-four\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 22, \u0022style\u0022: \u0022BOLD\u0022}], \u0022entityRanges\u0022: [], \u0022data\u0022: {\u0022alignment\u0022: \u0022left\u0022}}], \u0022entityMap\u0022: {}}",
-              "fonts": []
-            },
-            "maxWidth": "",
-            "minWidth": "",
-            "palette": {
-              "name": "toca",
-              "colours": [
-                "#ffffff",
-                "#dcdcdc",
-                "#bbbbbb",
-                "#707070",
-                "#e91e63",
-                "#470e3b",
-                "#ad1457",
-                "#682e40",
-                "#880e4f",
-                "#1565C0",
-                "#6a1b9a",
-                "#551046"
-              ]
-            },
-            "eventListenerName": "fbe4baa1-1b4a-4247-829a-478077a00774_setValue"
-          },
-          "slots": {},
-          "slotProps": {},
-          "classes": {
-            "root": []
-          },
-          "style": {}
-        },
-        "a95074a4-0386-4392-b92c-8a6b6179af61": {
-          "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
-          "id": "a95074a4-0386-4392-b92c-8a6b6179af61",
-          "name": "Playing as",
-          "options": {
-            "value": {
-              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022Playing as displayName\\u200b\u0022, \u0022type\u0022: \u0022unstyled\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [], \u0022entityRanges\u0022: [{\u0022offset\u0022: 11, \u0022length\u0022: 11, \u0022key\u0022: 0}], \u0022data\u0022: {\u0022alignment\u0022: \u0022left\u0022}}], \u0022entityMap\u0022: {\u00220\u0022: {\u0022type\u0022: \u0022DATACHIP\u0022, \u0022mutability\u0022: \u0022IMMUTABLE\u0022, \u0022data\u0022: {\u0022datachip\u0022: {\u0022type\u0022: \u0022context\u0022, \u0022sourceId\u0022: \u002201a2416d-6451-768b-b9b7-c4971b3090f5\u0022, \u0022sourceType\u0022: \u0022tableV3\u0022, \u0022key\u0022: \u0022displayName\u0022, \u0022kind\u0022: \u0022string\u0022, \u0022tableName\u0022: \u0022Players\u0022, \u0022subchip\u0022: \u0022\u0022}}}}}",
-              "fonts": []
-            },
-            "maxWidth": "",
-            "minWidth": "",
-            "palette": {
-              "name": "toca",
-              "colours": [
-                "#ffffff",
-                "#dcdcdc",
-                "#bbbbbb",
-                "#707070",
-                "#e91e63",
-                "#470e3b",
-                "#ad1457",
-                "#682e40",
-                "#880e4f",
-                "#1565C0",
-                "#6a1b9a",
-                "#551046"
-              ]
-            },
-            "eventListenerName": "a95074a4-0386-4392-b92c-8a6b6179af61_setValue"
           },
           "slots": {},
           "slotProps": {},
@@ -5074,7 +4961,7 @@
           "name": "Correct banner text",
           "options": {
             "value": {
-              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022\\u2713 revealedAnswer\\u200b\u0022, \u0022type\u0022: \u0022header-five\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 17, \u0022style\u0022: \u0022BOLD\u0022}], \u0022entityRanges\u0022: [{\u0022offset\u0022: 2, \u0022length\u0022: 14, \u0022key\u0022: 0}], \u0022data\u0022: {\u0022alignment\u0022: \u0022left\u0022}}], \u0022entityMap\u0022: {\u00220\u0022: {\u0022type\u0022: \u0022DATACHIP\u0022, \u0022mutability\u0022: \u0022IMMUTABLE\u0022, \u0022data\u0022: {\u0022datachip\u0022: {\u0022type\u0022: \u0022context\u0022, \u0022sourceId\u0022: \u002201a2416d-65b5-7052-813e-4e38c0ba6440\u0022, \u0022sourceType\u0022: \u0022tableV3\u0022, \u0022key\u0022: \u0022revealedAnswer\u0022, \u0022kind\u0022: \u0022string\u0022, \u0022tableName\u0022: \u0022GameState\u0022, \u0022subchip\u0022: \u0022\u0022}}}}}",
+              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022revealedAnswer\u200B\u0022, \u0022type\u0022: \u0022header-five\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 15, \u0022style\u0022: \u0022BOLD\u0022}], \u0022entityRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 14, \u0022key\u0022: 0}], \u0022data\u0022: {\u0022alignment\u0022: \u0022left\u0022}}], \u0022entityMap\u0022: {\u00220\u0022: {\u0022type\u0022: \u0022DATACHIP\u0022, \u0022mutability\u0022: \u0022IMMUTABLE\u0022, \u0022data\u0022: {\u0022datachip\u0022: {\u0022type\u0022: \u0022context\u0022, \u0022sourceId\u0022: \u002201a2416d-65b5-7052-813e-4e38c0ba6440\u0022, \u0022sourceType\u0022: \u0022tableV3\u0022, \u0022key\u0022: \u0022revealedAnswer\u0022, \u0022kind\u0022: \u0022string\u0022, \u0022tableName\u0022: \u0022GameState\u0022, \u0022subchip\u0022: \u0022\u0022}}}}}",
               "fonts": []
             },
             "maxWidth": "",
@@ -5112,13 +4999,14 @@
           "id": "d29e7c05-b2fa-4c9e-9763-9a84c4b3fbff",
           "name": "Correct banner box",
           "options": {
-            "spaceBetween": 0,
             "align": "center",
             "justify": "center",
-            "direction": 0
+            "direction": 0,
+            "spaceBetween": 2
           },
           "slots": {
             "root": [
+              "7a1c4e20-5b3d-4f8e-9c61-0d2e8a4b1c01",
               "0e0862f9-863d-44db-a6d0-2edd80e72a7f"
             ]
           },
@@ -5218,7 +5106,7 @@
           "name": "Wrong banner text",
           "options": {
             "value": {
-              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022\\u2715 revealedAnswer\\u200b\u0022, \u0022type\u0022: \u0022header-five\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 17, \u0022style\u0022: \u0022BOLD\u0022}], \u0022entityRanges\u0022: [{\u0022offset\u0022: 2, \u0022length\u0022: 14, \u0022key\u0022: 0}], \u0022data\u0022: {\u0022alignment\u0022: \u0022left\u0022}}], \u0022entityMap\u0022: {\u00220\u0022: {\u0022type\u0022: \u0022DATACHIP\u0022, \u0022mutability\u0022: \u0022IMMUTABLE\u0022, \u0022data\u0022: {\u0022datachip\u0022: {\u0022type\u0022: \u0022context\u0022, \u0022sourceId\u0022: \u002201a2416d-65b5-7052-813e-4e38c0ba6440\u0022, \u0022sourceType\u0022: \u0022tableV3\u0022, \u0022key\u0022: \u0022revealedAnswer\u0022, \u0022kind\u0022: \u0022string\u0022, \u0022tableName\u0022: \u0022GameState\u0022, \u0022subchip\u0022: \u0022\u0022}}}}}",
+              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022revealedAnswer\u200B\u0022, \u0022type\u0022: \u0022header-five\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 15, \u0022style\u0022: \u0022BOLD\u0022}], \u0022entityRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 14, \u0022key\u0022: 0}], \u0022data\u0022: {\u0022alignment\u0022: \u0022left\u0022}}], \u0022entityMap\u0022: {\u00220\u0022: {\u0022type\u0022: \u0022DATACHIP\u0022, \u0022mutability\u0022: \u0022IMMUTABLE\u0022, \u0022data\u0022: {\u0022datachip\u0022: {\u0022type\u0022: \u0022context\u0022, \u0022sourceId\u0022: \u002201a2416d-65b5-7052-813e-4e38c0ba6440\u0022, \u0022sourceType\u0022: \u0022tableV3\u0022, \u0022key\u0022: \u0022revealedAnswer\u0022, \u0022kind\u0022: \u0022string\u0022, \u0022tableName\u0022: \u0022GameState\u0022, \u0022subchip\u0022: \u0022\u0022}}}}}",
               "fonts": []
             },
             "maxWidth": "",
@@ -5256,13 +5144,14 @@
           "id": "561777e9-7e43-4e93-924d-fec9b0ac2bee",
           "name": "Wrong banner box",
           "options": {
-            "spaceBetween": 0,
             "align": "center",
             "justify": "center",
-            "direction": 0
+            "direction": 0,
+            "spaceBetween": 2
           },
           "slots": {
             "root": [
+              "7a1c4e20-5b3d-4f8e-9c61-0d2e8a4b1c02",
               "83e88682-8ba0-413b-af39-71403e46bf50"
             ]
           },
@@ -5714,6 +5603,245 @@
               "7d46e944-2853-46f2-b7bd-7bac0ee96244"
             ]
           },
+          "classes": {
+            "root": []
+          },
+          "style": {}
+        },
+        "2e6b7440-f22c-44e5-906d-6b5029d41dc9": {
+          "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
+          "id": "2e6b7440-f22c-44e5-906d-6b5029d41dc9",
+          "name": "My name",
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022displayName\\u200b (you)\u0022, \u0022type\u0022: \u0022unstyled\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 12, \u0022style\u0022: \u0022BOLD\u0022}], \u0022entityRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 11, \u0022key\u0022: 0}], \u0022data\u0022: {\u0022alignment\u0022: \u0022left\u0022}}], \u0022entityMap\u0022: {\u00220\u0022: {\u0022type\u0022: \u0022DATACHIP\u0022, \u0022mutability\u0022: \u0022IMMUTABLE\u0022, \u0022data\u0022: {\u0022datachip\u0022: {\u0022type\u0022: \u0022context\u0022, \u0022sourceId\u0022: \u002201a2416d-6451-768b-b9b7-c4971b3090f5\u0022, \u0022sourceType\u0022: \u0022tableV3\u0022, \u0022key\u0022: \u0022displayName\u0022, \u0022kind\u0022: \u0022string\u0022, \u0022tableName\u0022: \u0022Players\u0022, \u0022subchip\u0022: \u0022\u0022}}}}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "2e6b7440-f22c-44e5-906d-6b5029d41dc9_setValue"
+          },
+          "slots": {},
+          "classes": {
+            "root": []
+          },
+          "style": {}
+        },
+        "16d5ed6f-e43c-4346-a98e-2a2047244a65": {
+          "definitionId": "360bbd49-b840-46f6-a2b9-347a953cb6cf",
+          "id": "16d5ed6f-e43c-4346-a98e-2a2047244a65",
+          "name": "Is me",
+          "options": {
+            "condition": [
+              {
+                "kind": "text",
+                "text": "String(\u0022"
+              },
+              {
+                "kind": "chip",
+                "chip": {
+                  "type": "context",
+                  "sourceId": "01a2416d-6451-768b-b9b7-c4971b3090f5",
+                  "sourceType": "tableV3",
+                  "key": "appUserId",
+                  "kind": "string",
+                  "tableName": "Players",
+                  "subchip": ""
+                }
+              },
+              {
+                "kind": "text",
+                "text": "\u0022) === String(\u0022"
+              },
+              {
+                "kind": "chip",
+                "chip": {
+                  "type": "userData",
+                  "column": "appUserId",
+                  "name": "User appUserId"
+                }
+              },
+              {
+                "kind": "text",
+                "text": "\u0022)"
+              }
+            ],
+            "displayOnError": false
+          },
+          "slots": {
+            "root": [
+              "2e6b7440-f22c-44e5-906d-6b5029d41dc9"
+            ]
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          },
+          "style": {}
+        },
+        "aee40ef8-f790-4fb9-95fe-2f508d238cc5": {
+          "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
+          "id": "aee40ef8-f790-4fb9-95fe-2f508d238cc5",
+          "name": "Other name",
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022displayName\\u200b\u0022, \u0022type\u0022: \u0022unstyled\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [], \u0022entityRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 11, \u0022key\u0022: 0}], \u0022data\u0022: {\u0022alignment\u0022: \u0022left\u0022}}], \u0022entityMap\u0022: {\u00220\u0022: {\u0022type\u0022: \u0022DATACHIP\u0022, \u0022mutability\u0022: \u0022IMMUTABLE\u0022, \u0022data\u0022: {\u0022datachip\u0022: {\u0022type\u0022: \u0022context\u0022, \u0022sourceId\u0022: \u002201a2416d-6451-768b-b9b7-c4971b3090f5\u0022, \u0022sourceType\u0022: \u0022tableV3\u0022, \u0022key\u0022: \u0022displayName\u0022, \u0022kind\u0022: \u0022string\u0022, \u0022tableName\u0022: \u0022Players\u0022, \u0022subchip\u0022: \u0022\u0022}}}}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "aee40ef8-f790-4fb9-95fe-2f508d238cc5_setValue"
+          },
+          "slots": {},
+          "classes": {
+            "root": []
+          },
+          "style": {}
+        },
+        "72d39405-a960-4441-bce8-23dbc6b0c918": {
+          "definitionId": "360bbd49-b840-46f6-a2b9-347a953cb6cf",
+          "id": "72d39405-a960-4441-bce8-23dbc6b0c918",
+          "name": "Is other player",
+          "options": {
+            "condition": [
+              {
+                "kind": "text",
+                "text": "!("
+              },
+              {
+                "kind": "text",
+                "text": "String(\u0022"
+              },
+              {
+                "kind": "chip",
+                "chip": {
+                  "type": "context",
+                  "sourceId": "01a2416d-6451-768b-b9b7-c4971b3090f5",
+                  "sourceType": "tableV3",
+                  "key": "appUserId",
+                  "kind": "string",
+                  "tableName": "Players",
+                  "subchip": ""
+                }
+              },
+              {
+                "kind": "text",
+                "text": "\u0022) === String(\u0022"
+              },
+              {
+                "kind": "chip",
+                "chip": {
+                  "type": "userData",
+                  "column": "appUserId",
+                  "name": "User appUserId"
+                }
+              },
+              {
+                "kind": "text",
+                "text": "\u0022)"
+              },
+              {
+                "kind": "text",
+                "text": ")"
+              }
+            ],
+            "displayOnError": false
+          },
+          "slots": {
+            "root": [
+              "aee40ef8-f790-4fb9-95fe-2f508d238cc5"
+            ]
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          },
+          "style": {}
+        },
+        "2a1fbcab-60b8-464b-9b35-f0f9d016e20a": {
+          "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
+          "id": "2a1fbcab-60b8-464b-9b35-f0f9d016e20a",
+          "name": "Lobby player row",
+          "options": {
+            "align": "stretch",
+            "justify": "start",
+            "direction": 1,
+            "spaceBetween": 0
+          },
+          "slots": {
+            "root": [
+              "16d5ed6f-e43c-4346-a98e-2a2047244a65",
+              "72d39405-a960-4441-bce8-23dbc6b0c918"
+            ]
+          },
+          "classes": {
+            "root": []
+          },
+          "style": {}
+        },
+        "7a1c4e20-5b3d-4f8e-9c61-0d2e8a4b1c01": {
+          "definitionId": "f9ccf6b0-cf02-47ed-a431-62e039cbbe5d",
+          "id": "7a1c4e20-5b3d-4f8e-9c61-0d2e8a4b1c01",
+          "name": "Correct tick icon",
+          "options": {
+            "iconName": "check",
+            "color": "default",
+            "size": "medium",
+            "eventListenerName": "7a1c4e20-5b3d-4f8e-9c61-0d2e8a4b1c01_setIconName"
+          },
+          "slots": {},
+          "slotProps": {},
+          "classes": {
+            "root": []
+          },
+          "style": {}
+        },
+        "7a1c4e20-5b3d-4f8e-9c61-0d2e8a4b1c02": {
+          "definitionId": "f9ccf6b0-cf02-47ed-a431-62e039cbbe5d",
+          "id": "7a1c4e20-5b3d-4f8e-9c61-0d2e8a4b1c02",
+          "name": "Wrong cross icon",
+          "options": {
+            "iconName": "close",
+            "color": "default",
+            "size": "medium",
+            "eventListenerName": "7a1c4e20-5b3d-4f8e-9c61-0d2e8a4b1c02_setIconName"
+          },
+          "slots": {},
+          "slotProps": {},
           "classes": {
             "root": []
           },
