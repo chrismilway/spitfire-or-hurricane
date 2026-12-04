@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "id": "3cc9288a-1ebc-4fd2-8007-7e7dcd9a737d",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "id": "3cc9288a-1ebc-4fd2-8007-7e7dcd9a737d",
+    "accent": "#3b6fb6",
+    "route": "spitfire-or-hurricane-app",
+    "description": "Real-time quiz: players decide whether each picture is a Supermarine Spitfire or a Hawker Hurricane. Player app (Google sign-in) \u002B admin app (username/password).",
+    "cmsEnabled": false,
+    "versioning": true,
+    "workspaceId": "3cc9288a-1ebc-4fd2-8007-7e7dcd9a737d",
+    "resourceId": "3cc9288a-1ebc-4fd2-8007-7e7dcd9a737d",
+    "name": "Spitfire or Hurricane app"
+  }
+}
