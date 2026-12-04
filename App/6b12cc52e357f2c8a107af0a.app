@@ -108,48 +108,51 @@
         "type": "dark",
         "mode": "dark",
         "primary": {
-          "main": "#5b8fd9"
+          "main": "#E91E63"
         },
         "secondary": {
-          "main": "#d9a441"
+          "main": "#4F6377"
         },
         "error": {
-          "main": "#e5534b"
+          "main": "#FF5A5F"
         },
         "info": {
-          "main": "#5b8fd9"
+          "main": "#4DB8FF"
         },
         "warning": {
-          "main": "#d9a441"
+          "main": "#FFC53D"
         },
         "success": {
-          "main": "#4caf7a"
+          "main": "#34E08A"
         },
         "background": {
-          "paper": "#1a1f26",
-          "default": "#0f1216"
+          "paper": "#18212C",
+          "default": "#0E141C"
         },
         "text": {
           "primary": "#e8ecf1",
           "secondary": "#a4adba",
           "disabled": "#5c6673",
-          "hint": "#7b8592"
+          "hint": "rgba(0, 0, 0, 0.38)"
         }
       },
       "shape": {
-        "borderRadius": 12
+        "borderRadius": 2
       },
       "typography": {
         "fontFamily": "Roboto, Helvetica, Arial, sans-serif",
         "fontSize": 16
+      },
+      "viewportMode": "fluid",
+      "breakpoints": {
+        "xs": 414,
+        "sm": 768,
+        "md": 1280,
+        "lg": 1440,
+        "xl": 2160
       }
     },
-    "deployTargets": [
-      {
-        "useAsDefault": false,
-        "slug": "spitfire-or-hurricane-admin-claude-opus-5-5"
-      }
-    ],
+    "deployTargets": [],
     "enablePWA": false,
     "deleted": false,
     "demoable": false,

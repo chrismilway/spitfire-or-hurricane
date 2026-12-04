@@ -7,11 +7,6 @@
         "version": "0.0.6"
       },
       {
-        "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
-        "name": "Text",
-        "version": "0.0.9"
-      },
-      {
         "definitionId": "0579aaff-8a98-477c-99b9-8e7b385d486f",
         "name": "Repeating Layout",
         "version": "1.2.1"
@@ -20,6 +15,11 @@
         "definitionId": "360bbd49-b840-46f6-a2b9-347a953cb6cf",
         "name": "Conditional content",
         "version": "0.1.0"
+      },
+      {
+        "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
+        "name": "Text",
+        "version": "0.0.9"
       },
       {
         "definitionId": "3ffb8552-bd8f-4059-9c96-1f1c1b0af125",
@@ -32,11 +32,6 @@
         "version": "1.1.1"
       },
       {
-        "definitionId": "04d449e8-2206-4659-8337-40c3192f2be9",
-        "name": "Button",
-        "version": "0.0.6"
-      },
-      {
         "definitionId": "cfe16000-b20d-488e-b9a6-17e3123cbf36",
         "name": "Form Layout",
         "version": "1.3.2"
@@ -45,6 +40,16 @@
         "definitionId": "d61cd236-8331-4bf5-b38e-ba5785daf28a",
         "name": "Submit Button",
         "version": "0.1.2"
+      },
+      {
+        "definitionId": "04d449e8-2206-4659-8337-40c3192f2be9",
+        "name": "Button",
+        "version": "0.0.6"
+      },
+      {
+        "definitionId": "efb2e314-e281-45ce-9883-e7162a3164f0",
+        "name": "Positional Wrapper",
+        "version": "0.0.3"
       }
     ],
     "appActionsDetails": [
@@ -62,6 +67,11 @@
         "definitionId": "3fd837b9-083d-43c4-9288-f9db31fb3866",
         "name": "Set In Page Value",
         "version": "1.0.3"
+      },
+      {
+        "definitionId": "29ea6802-ec94-4706-8a18-1a7ffe7248ad",
+        "name": "Update Table Rows by Query",
+        "version": "1.1.0"
       }
     ]
   }
