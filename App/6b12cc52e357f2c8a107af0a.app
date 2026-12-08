@@ -118,31 +118,31 @@
         "type": "dark",
         "mode": "dark",
         "primary": {
-          "main": "#E91E63"
+          "main": "#8B7553"
         },
         "secondary": {
-          "main": "#4F6377"
+          "main": "#55663F"
         },
         "error": {
-          "main": "#FF5A5F"
+          "main": "#B3282D"
         },
         "info": {
-          "main": "#4DB8FF"
+          "main": "#9FB4A8"
         },
         "warning": {
-          "main": "#FFC53D"
+          "main": "#D4A017"
         },
         "success": {
-          "main": "#34E08A"
+          "main": "#6E8F3E"
         },
         "background": {
-          "paper": "#18212C",
-          "default": "#0E141C"
+          "paper": "#212819",
+          "default": "#151A12"
         },
         "text": {
-          "primary": "#e8ecf1",
-          "secondary": "#a4adba",
-          "disabled": "#5c6673",
+          "primary": "#ECE8D5",
+          "secondary": "#B5B09A",
+          "disabled": "#6B6A5C",
           "hint": "rgba(0, 0, 0, 0.38)"
         }
       },

@@ -76,7 +76,8 @@
             ]
           },
           "style": {
-            "backgroundColor": "#2c354c"
+            "backgroundColor": "#3F4A33",
+            "backgroundImage": "linear-gradient(90deg, #6E5B43, #3F4A33)"
           }
         },
         "ab37303a-42f4-4db8-b0a8-be814b400475": {
@@ -656,15 +657,22 @@
                   "query": [
                     {
                       "field": "displayName",
-                      "operator": "IS",
+                      "operator": "IS NOT",
                       "caseSensitive": false,
                       "value": null
+                    },
+                    {
+                      "field": "displayName",
+                      "operator": "!=",
+                      "value": "",
+                      "caseSensitive": false,
+                      "andor": "AND"
                     }
                   ],
                   "limit": 1,
                   "offset": 0
                 },
-                "name": "Count unnamed",
+                "name": "Count named",
                 "position": [
                   14,
                   4
@@ -1022,7 +1030,7 @@
                   }
                 ],
                 "map": {
-                  "message": "Waiting for every player to choose a display name.",
+                  "message": "At least 1 player needs a display name before the game can start.",
                   "duration": 4000,
                   "variant": "warning"
                 },
@@ -1119,7 +1127,7 @@
                 "id": "575bf56d-a824-4ab6-b37a-fb6f96ba2eab",
                 "from": "2c142bea-2286-40f2-bc60-4305c0662f4e",
                 "to": "09182151-ffd2-4db5-870e-23a2ef2ad632",
-                "condition": "$$rows\u002B9e46632e-ed11-45a6-8036-d843e73f1bd1:Rows - Count players$$ \u003E 0 \u0026\u0026 $$rows\u002B6a32ddbe-948e-4a8f-889d-cd9def4bec2a:Rows - Count unnamed$$ == 0 \u0026\u0026 $$rows\u002B44f1271e-9774-471c-b7b9-97b0e830c509:Rows - Count rounds$$ \u003E 0"
+                "condition": "$$rows\u002B6a32ddbe-948e-4a8f-889d-cd9def4bec2a:Rows - Count named$$ \u003E= 1 \u0026\u0026 $$rows\u002B44f1271e-9774-471c-b7b9-97b0e830c509:Rows - Count rounds$$ \u003E 0"
               },
               {
                 "id": "fae11c22-dad1-4ad3-b1bb-9fc2e45a5f6c",
@@ -1131,13 +1139,13 @@
                 "id": "46ccdc82-8017-48bc-8dfc-5e59a35599cb",
                 "from": "2c142bea-2286-40f2-bc60-4305c0662f4e",
                 "to": "8edb1ce8-f815-4590-8aae-24a590adedf9",
-                "condition": "$$rows\u002B9e46632e-ed11-45a6-8036-d843e73f1bd1:Rows - Count players$$ \u003E 0 \u0026\u0026 $$rows\u002B6a32ddbe-948e-4a8f-889d-cd9def4bec2a:Rows - Count unnamed$$ \u003E 0"
+                "condition": "$$rows\u002B9e46632e-ed11-45a6-8036-d843e73f1bd1:Rows - Count players$$ \u003E 0 \u0026\u0026 $$rows\u002B6a32ddbe-948e-4a8f-889d-cd9def4bec2a:Rows - Count named$$ \u003C 1"
               },
               {
                 "id": "3106374a-2256-4392-87bf-fb7d28735a4f",
                 "from": "2c142bea-2286-40f2-bc60-4305c0662f4e",
                 "to": "548d0abb-c8d6-4cda-8bcd-f0dad0992a11",
-                "condition": "$$rows\u002B9e46632e-ed11-45a6-8036-d843e73f1bd1:Rows - Count players$$ \u003E 0 \u0026\u0026 $$rows\u002B6a32ddbe-948e-4a8f-889d-cd9def4bec2a:Rows - Count unnamed$$ == 0 \u0026\u0026 $$rows\u002B44f1271e-9774-471c-b7b9-97b0e830c509:Rows - Count rounds$$ == 0"
+                "condition": "$$rows\u002B6a32ddbe-948e-4a8f-889d-cd9def4bec2a:Rows - Count named$$ \u003E= 1 \u0026\u0026 $$rows\u002B44f1271e-9774-471c-b7b9-97b0e830c509:Rows - Count rounds$$ == 0"
               },
               {
                 "id": "fc93abf8-5071-41de-adb2-44ae0910e020",
@@ -1535,7 +1543,7 @@
             "root": []
           },
           "style": {
-            "color": "#a4adba"
+            "color": "#B5B09A"
           }
         },
         "133e7a7f-246c-4cd9-9590-ae33d2f378fc": {
@@ -2399,10 +2407,14 @@
           "slotProps": {},
           "classes": {
             "root": [
-              "p-4"
+              "p-4",
+              "w-full",
+              "mx-auto"
             ]
           },
-          "style": {}
+          "style": {
+            "maxWidth": "500px"
+          }
         },
         "19253b4f-8333-420c-9b5e-eb40f0993df7": {
           "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
@@ -2580,7 +2592,7 @@
                 ],
                 "map": {
                   "title": "Start a new game?",
-                  "body": "Players go back to the lobby and will need to choose a new display name. Answers are cleared when you start the next game.",
+                  "body": "Players go back to the lobby and will need to choose a new display name. All player answers are cleared.",
                   "yes": "Back to lobby",
                   "no": "Cancel"
                 },
@@ -2713,6 +2725,47 @@
                   26,
                   4
                 ]
+              },
+              {
+                "chunkId": "6916010983242d9480bdba1e",
+                "type": "web",
+                "category": "action",
+                "definitionId": "f5371ec5-484b-4ab9-a4b8-5f4c5b505a9f",
+                "nodeId": "35692984-97f9-4470-ada1-7f7e097e32a0",
+                "key": "delete_table_rows_by_query",
+                "label": "Delete Table Rows By Query",
+                "inputs": [
+                  {
+                    "required": true,
+                    "skipEvaluation": true,
+                    "key": "table",
+                    "label": "Table",
+                    "type": "Table"
+                  },
+                  {
+                    "required": true,
+                    "skipEvaluation": false,
+                    "key": "query",
+                    "label": "Query",
+                    "type": "Query"
+                  }
+                ],
+                "map": {
+                  "table": "$$Answers@eyJ0eXBlIjoidGFibGVWMyIsImRhdGFTdG9yZUlkIjoiMDgwMTc4Y2QtYjVmYS00Mzc5LWFlYmYtMWQwMTE1ODU3ZGRlIiwiaWQiOiIwMWEyNDE2ZC03ZTQ3LTcwNjgtOTQwMy04OWI3Y2MyOGNmZTIiLCJuYW1lIjoiQW5zd2VycyIsInN1YnNjcmliZVRvQ2hhbmdlcyI6dHJ1ZSwicXVlcnkiOltdLCJvZmZzZXQiOjAsImxpbWl0IjoxMDAsImlzVmlldyI6ZmFsc2V9:Answers$$",
+                  "query": [
+                    {
+                      "field": "roundNumber",
+                      "operator": "\u003E",
+                      "value": -1,
+                      "caseSensitive": false
+                    }
+                  ]
+                },
+                "name": "Clear answers",
+                "position": [
+                  32,
+                  4
+                ]
               }
             ],
             "links": [
@@ -2736,6 +2789,11 @@
                 "id": "6c9ba43e-e16b-407e-abb7-9fb6fad780ae",
                 "from": "1c779c1c-ade4-423d-b6f2-b5a641875867",
                 "to": "a629ba29-f4c0-4f89-9fbe-7bf93f7f3bd3"
+              },
+              {
+                "id": "09e36de6-f6e3-489f-bd16-52cda90550d2",
+                "from": "a629ba29-f4c0-4f89-9fbe-7bf93f7f3bd3",
+                "to": "35692984-97f9-4470-ada1-7f7e097e32a0"
               }
             ]
           },
@@ -2890,16 +2948,20 @@
           },
           "slots": {
             "root": [
-              "9b89d82f-5d74-4b58-8684-153242f2b577",
+              "ee14ecd4-4574-4772-86b6-fb6ca4122e77",
               "0bece623-fcdc-4176-be76-a5d3bf6e6805",
               "f9070c7a-bc25-49ad-abae-fb1f7c233bf7"
             ]
           },
           "slotProps": {},
           "classes": {
-            "root": []
+            "root": [
+              "pb-1"
+            ]
           },
-          "style": {}
+          "style": {
+            "borderBottom": "1px solid rgba(139, 117, 83, 0.35)"
+          }
         },
         "9b89d82f-5d74-4b58-8684-153242f2b577": {
           "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
@@ -2907,7 +2969,7 @@
           "name": "Position",
           "options": {
             "value": {
-              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022value\\u200b\u0022, \u0022type\u0022: \u0022header-three\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 6, \u0022style\u0022: \u0022BOLD\u0022}], \u0022entityRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 5, \u0022key\u0022: 0}], \u0022data\u0022: {\u0022alignment\u0022: \u0022left\u0022}}], \u0022entityMap\u0022: {\u00220\u0022: {\u0022type\u0022: \u0022DATACHIP\u0022, \u0022mutability\u0022: \u0022IMMUTABLE\u0022, \u0022data\u0022: {\u0022datachip\u0022: {\u0022type\u0022: \u0022tableV3\u0022, \u0022dataStoreId\u0022: \u0022080178cd-b5fa-4379-aebf-1d0115857dde\u0022, \u0022id\u0022: \u0022283c17c1-b81a-4e4c-94d6-25fd365db2fe\u0022, \u0022name\u0022: \u0022position\u0022, \u0022subscribeToChanges\u0022: true, \u0022query\u0022: [{\u0022field\u0022: \u0022score\u0022, \u0022operator\u0022: \u0022\u003E\u0022, \u0022value\u0022: \u0022$$score@eyJ0eXBlIjoiY29udGV4dCIsInNvdXJjZUlkIjoiMjgzYzE3YzEtYjgxYS00ZTRjLTk0ZDYtMjVmZDM2NWRiMmZlIiwic291cmNlVHlwZSI6InRhYmxlVjMiLCJrZXkiOiJzY29yZSIsImtpbmQiOiJudW1iZXIiLCJ0YWJsZU5hbWUiOiJTY29yZWJvYXJkIiwic3ViY2hpcCI6IiJ9:score$$\u0022, \u0022caseSensitive\u0022: false}, {\u0022field\u0022: \u0022player_id\u0022, \u0022operator\u0022: \u0022=\u0022, \u0022value\u0022: \u0022$$player_id@eyJ0eXBlIjoiY29udGV4dCIsInNvdXJjZUlkIjoiMjgzYzE3YzEtYjgxYS00ZTRjLTk0ZDYtMjVmZDM2NWRiMmZlIiwic291cmNlVHlwZSI6InRhYmxlVjMiLCJrZXkiOiJwbGF5ZXJfaWQiLCJraW5kIjoic3RyaW5nIiwidGFibGVOYW1lIjoiU2NvcmVib2FyZCIsInN1YmNoaXAiOiIifQ==:player_id$$\u0022, \u0022caseSensitive\u0022: false, \u0022andor\u0022: \u0022OR\u0022}], \u0022offset\u0022: 0, \u0022limit\u0022: 500, \u0022isView\u0022: true, \u0022subChip\u0022: {\u0022jsonPath\u0022: \u0022$.rows.length\u0022, \u0022type\u0022: \u0022Number\u0022}}}}}}",
+              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022value\\u200b\u0022, \u0022type\u0022: \u0022header-four\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 6, \u0022style\u0022: \u0022BOLD\u0022}], \u0022entityRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 5, \u0022key\u0022: 0}], \u0022data\u0022: {\u0022alignment\u0022: \u0022left\u0022}}], \u0022entityMap\u0022: {\u00220\u0022: {\u0022type\u0022: \u0022DATACHIP\u0022, \u0022mutability\u0022: \u0022IMMUTABLE\u0022, \u0022data\u0022: {\u0022datachip\u0022: {\u0022type\u0022: \u0022tableV3\u0022, \u0022dataStoreId\u0022: \u0022080178cd-b5fa-4379-aebf-1d0115857dde\u0022, \u0022id\u0022: \u0022283c17c1-b81a-4e4c-94d6-25fd365db2fe\u0022, \u0022name\u0022: \u0022position\u0022, \u0022subscribeToChanges\u0022: true, \u0022query\u0022: [{\u0022field\u0022: \u0022score\u0022, \u0022operator\u0022: \u0022\u003E\u0022, \u0022value\u0022: \u0022$$score@eyJ0eXBlIjoiY29udGV4dCIsInNvdXJjZUlkIjoiMjgzYzE3YzEtYjgxYS00ZTRjLTk0ZDYtMjVmZDM2NWRiMmZlIiwic291cmNlVHlwZSI6InRhYmxlVjMiLCJrZXkiOiJzY29yZSIsImtpbmQiOiJudW1iZXIiLCJ0YWJsZU5hbWUiOiJTY29yZWJvYXJkIiwic3ViY2hpcCI6IiJ9:score$$\u0022, \u0022caseSensitive\u0022: false}, {\u0022field\u0022: \u0022player_id\u0022, \u0022operator\u0022: \u0022=\u0022, \u0022value\u0022: \u0022$$player_id@eyJ0eXBlIjoiY29udGV4dCIsInNvdXJjZUlkIjoiMjgzYzE3YzEtYjgxYS00ZTRjLTk0ZDYtMjVmZDM2NWRiMmZlIiwic291cmNlVHlwZSI6InRhYmxlVjMiLCJrZXkiOiJwbGF5ZXJfaWQiLCJraW5kIjoic3RyaW5nIiwidGFibGVOYW1lIjoiU2NvcmVib2FyZCIsInN1YmNoaXAiOiIifQ==:player_id$$\u0022, \u0022caseSensitive\u0022: false, \u0022andor\u0022: \u0022OR\u0022}], \u0022offset\u0022: 0, \u0022limit\u0022: 500, \u0022isView\u0022: true, \u0022subChip\u0022: {\u0022jsonPath\u0022: \u0022$.rows.length\u0022, \u0022type\u0022: \u0022Number\u0022}}}}}}",
               "fonts": []
             },
             "maxWidth": "",
@@ -2935,7 +2997,7 @@
           "slotProps": {},
           "classes": {
             "root": [
-              "w-10"
+              "whitespace-no-wrap"
             ]
           },
           "style": {
@@ -3053,7 +3115,7 @@
             "root": []
           },
           "style": {
-            "color": "#FFFFFF"
+            "color": "#F2EFE0"
           }
         },
         "0dda77c4-c393-42ba-abdf-aee9c9ddd14e": {
@@ -3091,7 +3153,7 @@
             "root": []
           },
           "style": {
-            "color": "#FFFFFF"
+            "color": "#F2EFE0"
           }
         },
         "54956cdb-d2ca-4da7-b9b9-bd232bf9cf87": {
@@ -3117,7 +3179,7 @@
             ]
           },
           "style": {
-            "backgroundColor": "#3D8E21"
+            "backgroundColor": "#5B7F35"
           }
         },
         "04f76af0-26ca-4225-a1b1-63bc7c67c00c": {
@@ -3155,7 +3217,7 @@
             "root": []
           },
           "style": {
-            "color": "#FFFFFF"
+            "color": "#F2EFE0"
           }
         },
         "c75c6b06-fdbf-4a9c-b9ce-8efc83960bb0": {
@@ -3193,7 +3255,7 @@
             "root": []
           },
           "style": {
-            "color": "#FFFFFF"
+            "color": "#F2EFE0"
           }
         },
         "b8f0241d-ff11-4d8e-8f39-0f9b10673ba3": {
@@ -3219,7 +3281,7 @@
             ]
           },
           "style": {
-            "backgroundColor": "#D15802"
+            "backgroundColor": "#9C6B22"
           }
         },
         "9cf31311-88c7-4a1e-afd3-a63e562f8c40": {
@@ -3256,7 +3318,6 @@
         "5d055ddb-210e-4041-9cc3-b8f2694f7b87": {
           "definitionId": "360bbd49-b840-46f6-a2b9-347a953cb6cf",
           "id": "5d055ddb-210e-4041-9cc3-b8f2694f7b87",
-          "name": "All players named",
           "options": {
             "displayOnError": false,
             "condition": [
@@ -3275,16 +3336,16 @@
                   "query": [
                     {
                       "field": "displayName",
-                      "operator": "IS",
+                      "operator": "IS NOT",
                       "caseSensitive": false,
                       "value": null
                     },
                     {
                       "field": "displayName",
-                      "operator": "=",
+                      "operator": "!=",
                       "value": "",
                       "caseSensitive": false,
-                      "andor": "OR"
+                      "andor": "AND"
                     }
                   ],
                   "offset": 0,
@@ -3298,29 +3359,7 @@
               },
               {
                 "kind": "text",
-                "text": "\u0022) === 0 \u0026\u0026 Number(\u0022"
-              },
-              {
-                "kind": "chip",
-                "chip": {
-                  "type": "tableV3",
-                  "dataStoreId": "080178cd-b5fa-4379-aebf-1d0115857dde",
-                  "id": "01a2416d-6451-768b-b9b7-c4971b3090f5",
-                  "name": "Players",
-                  "subscribeToChanges": true,
-                  "query": [],
-                  "offset": 0,
-                  "limit": 500,
-                  "isView": false,
-                  "subChip": {
-                    "jsonPath": "$.rows.length",
-                    "type": "Number"
-                  }
-                }
-              },
-              {
-                "kind": "text",
-                "text": "\u0022) \u003E 0"
+                "text": "\u0022) \u003E= 1"
               }
             ]
           },
@@ -3333,12 +3372,12 @@
           "classes": {
             "root": []
           },
-          "style": {}
+          "style": {},
+          "name": "Enough players named"
         },
         "77858a9e-d81d-437f-9cf3-f6c6c2affb23": {
           "definitionId": "360bbd49-b840-46f6-a2b9-347a953cb6cf",
           "id": "77858a9e-d81d-437f-9cf3-f6c6c2affb23",
-          "name": "Waiting for names",
           "options": {
             "displayOnError": false,
             "condition": [
@@ -3357,16 +3396,16 @@
                   "query": [
                     {
                       "field": "displayName",
-                      "operator": "IS",
+                      "operator": "IS NOT",
                       "caseSensitive": false,
                       "value": null
                     },
                     {
                       "field": "displayName",
-                      "operator": "=",
+                      "operator": "!=",
                       "value": "",
                       "caseSensitive": false,
-                      "andor": "OR"
+                      "andor": "AND"
                     }
                   ],
                   "offset": 0,
@@ -3380,29 +3419,7 @@
               },
               {
                 "kind": "text",
-                "text": "\u0022) === 0 \u0026\u0026 Number(\u0022"
-              },
-              {
-                "kind": "chip",
-                "chip": {
-                  "type": "tableV3",
-                  "dataStoreId": "080178cd-b5fa-4379-aebf-1d0115857dde",
-                  "id": "01a2416d-6451-768b-b9b7-c4971b3090f5",
-                  "name": "Players",
-                  "subscribeToChanges": true,
-                  "query": [],
-                  "offset": 0,
-                  "limit": 500,
-                  "isView": false,
-                  "subChip": {
-                    "jsonPath": "$.rows.length",
-                    "type": "Number"
-                  }
-                }
-              },
-              {
-                "kind": "text",
-                "text": "\u0022) \u003E 0)"
+                "text": "\u0022) \u003E= 1)"
               }
             ]
           },
@@ -3415,7 +3432,8 @@
           "classes": {
             "root": []
           },
-          "style": {}
+          "style": {},
+          "name": "Not enough players named"
         },
         "ad4c137f-5d13-47bc-b367-8662f5b05d44": {
           "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
@@ -3810,6 +3828,128 @@
           "slots": {},
           "classes": {
             "root": []
+          }
+        },
+        "458e0c79-2835-4086-a8bf-0920f4f6930b": {
+          "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
+          "id": "458e0c79-2835-4086-a8bf-0920f4f6930b",
+          "name": "Rank leading zero",
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u00220\u0022, \u0022type\u0022: \u0022header-four\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 1, \u0022style\u0022: \u0022BOLD\u0022}], \u0022entityRanges\u0022: [], \u0022data\u0022: {\u0022alignment\u0022: \u0022left\u0022}}], \u0022entityMap\u0022: {}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "458e0c79-2835-4086-a8bf-0920f4f6930b_setValue"
+          },
+          "slots": {},
+          "classes": {
+            "root": [
+              "whitespace-no-wrap"
+            ]
+          },
+          "style": {
+            "opacity": 0.25
+          }
+        },
+        "c7840304-23e7-48e5-8b59-d72d4ec2d66d": {
+          "definitionId": "360bbd49-b840-46f6-a2b9-347a953cb6cf",
+          "id": "c7840304-23e7-48e5-8b59-d72d4ec2d66d",
+          "name": "Rank below 10",
+          "options": {
+            "condition": [
+              {
+                "kind": "text",
+                "text": "Number(\u0022"
+              },
+              {
+                "kind": "chip",
+                "chip": {
+                  "type": "tableV3",
+                  "dataStoreId": "080178cd-b5fa-4379-aebf-1d0115857dde",
+                  "id": "283c17c1-b81a-4e4c-94d6-25fd365db2fe",
+                  "name": "position",
+                  "subscribeToChanges": true,
+                  "query": [
+                    {
+                      "field": "score",
+                      "operator": "\u003E",
+                      "value": "$$score@eyJ0eXBlIjoiY29udGV4dCIsInNvdXJjZUlkIjoiMjgzYzE3YzEtYjgxYS00ZTRjLTk0ZDYtMjVmZDM2NWRiMmZlIiwic291cmNlVHlwZSI6InRhYmxlVjMiLCJrZXkiOiJzY29yZSIsImtpbmQiOiJudW1iZXIiLCJ0YWJsZU5hbWUiOiJTY29yZWJvYXJkIiwic3ViY2hpcCI6IiJ9:score$$",
+                      "caseSensitive": false
+                    },
+                    {
+                      "field": "player_id",
+                      "operator": "=",
+                      "value": "$$player_id@eyJ0eXBlIjoiY29udGV4dCIsInNvdXJjZUlkIjoiMjgzYzE3YzEtYjgxYS00ZTRjLTk0ZDYtMjVmZDM2NWRiMmZlIiwic291cmNlVHlwZSI6InRhYmxlVjMiLCJrZXkiOiJwbGF5ZXJfaWQiLCJraW5kIjoic3RyaW5nIiwidGFibGVOYW1lIjoiU2NvcmVib2FyZCIsInN1YmNoaXAiOiIifQ==:player_id$$",
+                      "caseSensitive": false,
+                      "andor": "OR"
+                    }
+                  ],
+                  "offset": 0,
+                  "limit": 500,
+                  "isView": true,
+                  "subChip": {
+                    "jsonPath": "$.rows.length",
+                    "type": "Number"
+                  }
+                }
+              },
+              {
+                "kind": "text",
+                "text": "\u0022) \u003C 10"
+              }
+            ],
+            "displayOnError": false
+          },
+          "slots": {
+            "root": [
+              "458e0c79-2835-4086-a8bf-0920f4f6930b"
+            ]
+          },
+          "classes": {
+            "root": []
+          }
+        },
+        "ee14ecd4-4574-4772-86b6-fb6ca4122e77": {
+          "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
+          "id": "ee14ecd4-4574-4772-86b6-fb6ca4122e77",
+          "name": "Rank",
+          "options": {
+            "align": "center",
+            "justify": "start",
+            "direction": 0,
+            "spaceBetween": 0
+          },
+          "slots": {
+            "root": [
+              "c7840304-23e7-48e5-8b59-d72d4ec2d66d",
+              "9b89d82f-5d74-4b58-8684-153242f2b577"
+            ]
+          },
+          "classes": {
+            "root": [
+              "w-14",
+              "flex-shrink-0",
+              "-my-1"
+            ]
           }
         }
       },
