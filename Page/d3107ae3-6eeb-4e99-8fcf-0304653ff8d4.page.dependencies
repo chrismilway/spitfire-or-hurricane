@@ -1,0 +1,58 @@
+{
+  "dependencies": {
+    "componentDetails": [
+      {
+        "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
+        "name": "Text",
+        "version": "0.0.9"
+      },
+      {
+        "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
+        "name": "Flex Layout",
+        "version": "0.0.6"
+      },
+      {
+        "definitionId": "0579aaff-8a98-477c-99b9-8e7b385d486f",
+        "name": "Repeating Layout",
+        "version": "1.2.1"
+      },
+      {
+        "definitionId": "360bbd49-b840-46f6-a2b9-347a953cb6cf",
+        "name": "Conditional content",
+        "version": "0.1.0"
+      },
+      {
+        "definitionId": "3eb8ab66-7732-4ed0-8ee4-debad9ff24db",
+        "name": "Image",
+        "version": "1.1.1"
+      },
+      {
+        "definitionId": "f9ccf6b0-cf02-47ed-a431-62e039cbbe5d",
+        "name": "Icon",
+        "version": "0.1.1"
+      },
+      {
+        "definitionId": "efb2e314-e281-45ce-9883-e7162a3164f0",
+        "name": "Positional Wrapper",
+        "version": "0.0.3"
+      },
+      {
+        "definitionId": "04d449e8-2206-4659-8337-40c3192f2be9",
+        "name": "Button",
+        "version": "0.0.6"
+      },
+      {
+        "definitionId": "060a1741-18b8-47ae-886d-857dabfba1d7",
+        "name": "Responsive Grid",
+        "version": "0.0.2"
+      }
+    ],
+    "appActionsDetails": [
+      {
+        "definitionId": "dc417825-5886-4439-a9d8-0c6d173bce12",
+        "name": "Redirect",
+        "version": "0.0.2"
+      }
+    ]
+  }
+}

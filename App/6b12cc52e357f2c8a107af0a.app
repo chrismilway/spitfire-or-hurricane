@@ -10,10 +10,20 @@
     "description": "Admin app: watch players register, start the game, reveal answers and move between rounds.",
     "pages": [
       {
+        "id": "34d81a36-f7cb-49b9-8d66-d7c50cc761cb",
+        "pageId": "6b17ce435e18eb21702d94eb",
+        "pageEntityId": "d3107ae3-6eeb-4e99-8fcf-0304653ff8d4",
+        "slug": "",
+        "name": "Display",
+        "hidden": false,
+        "restricted": false,
+        "parameters": []
+      },
+      {
         "id": "b7c4de57-9479-40d6-a596-9492a93337ec",
         "pageId": "6b12ce32e357f2c8a107af0d",
         "pageEntityId": "cebb2e15-9224-484d-a598-b3906378a538",
-        "slug": "",
+        "slug": "admin",
         "name": "Control",
         "hidden": false,
         "restricted": true,

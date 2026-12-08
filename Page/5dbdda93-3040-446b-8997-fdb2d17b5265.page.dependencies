@@ -64,6 +64,11 @@
         "version": "1.1.0"
       },
       {
+        "definitionId": "6710a202-fff2-46ee-9359-4b5e65929f9f",
+        "name": "Execute JavaScript",
+        "version": "1.0.4"
+      },
+      {
         "definitionId": "82b74fcc-5158-4285-9306-772bad1fbe24",
         "name": "Add Row to Table",
         "version": "1.1.0"

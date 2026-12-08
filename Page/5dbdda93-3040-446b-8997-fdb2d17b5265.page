@@ -51,7 +51,6 @@
                 "nodeId": "4d8ff3c6-cb80-4959-a2e2-27c00659bc6a",
                 "key": "get_table_information",
                 "label": "Get Table Information",
-                "name": "Find me",
                 "inputs": [
                   {
                     "required": true,
@@ -115,6 +114,7 @@
                   "limit": 1,
                   "offset": 0
                 },
+                "name": "Find me",
                 "position": [
                   8,
                   4
@@ -125,12 +125,50 @@
                 "nodeId": "dccb9edb-e3d5-4f1f-9e00-0cd414df56c9",
                 "key": "exclusive",
                 "label": "Exclusive",
+                "map": {},
                 "name": "New player",
                 "position": [
                   14,
                   4
+                ]
+              },
+              {
+                "chunkId": "6a8c1c2f034b7316f880b743",
+                "type": "web",
+                "category": "action",
+                "definitionId": "6710a202-fff2-46ee-9359-4b5e65929f9f",
+                "nodeId": "1af1cc6d-1beb-4d2b-a927-b728d5594387",
+                "key": "execute_javascript",
+                "label": "Execute JavaScript",
+                "name": "Mask email",
+                "inputs": [
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "inputs",
+                    "label": "Inputs",
+                    "type": "KeyValue"
+                  },
+                  {
+                    "required": false,
+                    "helperText": "Return a JS Function or a value",
+                    "skipEvaluation": false,
+                    "key": "code",
+                    "label": "Code",
+                    "type": "Javascript"
+                  }
                 ],
-                "map": {}
+                "outputs": [
+                  {
+                    "key": "value",
+                    "label": "Value",
+                    "type": "Any"
+                  }
+                ],
+                "map": {
+                  "code": "const e = String(\u0027$$User email@eyJ0eXBlIjoidXNlckRhdGEiLCJjb2x1bW4iOiJlbWFpbCIsIm5hbWUiOiJVc2VyIGVtYWlsIn0=:User email$$\u0027).trim(); const at = e.lastIndexOf(\u0027@\u0027); if (at \u003C 0) return e ? e.slice(0, 3) \u002B \u0027***\u0027 : \u0027\u0027; const local = e.slice(0, at); const keep = Math.min(3, Math.floor(local.length / 2)); return local.slice(0, keep) \u002B \u0027*\u0027.repeat(local.length - keep) \u002B e.slice(at);",
+                  "inputs": []
+                }
               },
               {
                 "chunkId": "691601de83242d9480bdba20",
@@ -165,13 +203,13 @@
                 ],
                 "map": {
                   "table": "$$Players@eyJ0eXBlIjoidGFibGVWMyIsImRhdGFTdG9yZUlkIjoiMDgwMTc4Y2QtYjVmYS00Mzc5LWFlYmYtMWQwMTE1ODU3ZGRlIiwiaWQiOiIwMWEyNDE2ZC02NDUxLTc2OGItYjliNy1jNDk3MWIzMDkwZjUiLCJuYW1lIjoiUGxheWVycyIsInN1YnNjcmliZVRvQ2hhbmdlcyI6dHJ1ZSwicXVlcnkiOltdLCJvZmZzZXQiOjAsImxpbWl0IjoxMDAsImlzVmlldyI6ZmFsc2V9:Players$$",
-                  "record": "{\u0022appUserId\u0022:\u0022$$User appUserId@eyJ0eXBlIjoidXNlckRhdGEiLCJjb2x1bW4iOiJhcHBVc2VySWQiLCJuYW1lIjoiVXNlciBhcHBVc2VySWQifQ==:User appUserId$$\u0022,\u0022email\u0022:\u0022$$User email@eyJ0eXBlIjoidXNlckRhdGEiLCJjb2x1bW4iOiJlbWFpbCIsIm5hbWUiOiJVc2VyIGVtYWlsIn0=:User email$$\u0022}"
+                  "record": "{\u0022appUserId\u0022:\u0022$$User appUserId@eyJ0eXBlIjoidXNlckRhdGEiLCJjb2x1bW4iOiJhcHBVc2VySWQiLCJuYW1lIjoiVXNlciBhcHBVc2VySWQifQ==:User appUserId$$\u0022,\u0022email\u0022:\u0022$$value\u002B1af1cc6d-1beb-4d2b-a927-b728d5594387:Value - Execute JavaScript$$\u0022}"
                 },
+                "name": "Add player",
                 "position": [
                   20,
                   4
-                ],
-                "name": "Add player"
+                ]
               }
             ],
             "links": [
@@ -188,8 +226,13 @@
               {
                 "id": "d7d462d5-6172-4901-9d8c-c249700ea28d",
                 "from": "dccb9edb-e3d5-4f1f-9e00-0cd414df56c9",
-                "to": "8449c9f4-f865-4517-9009-54d2bea08ec1",
+                "to": "1af1cc6d-1beb-4d2b-a927-b728d5594387",
                 "condition": "Number($$rows\u002B4d8ff3c6-cb80-4959-a2e2-27c00659bc6a:Rows - Find me$$) === 0 \u0026\u0026 \u0027$$User appUserId@eyJ0eXBlIjoidXNlckRhdGEiLCJjb2x1bW4iOiJhcHBVc2VySWQiLCJuYW1lIjoiVXNlciBhcHBVc2VySWQifQ==:User appUserId$$\u0027 !== \u0027\u0027"
+              },
+              {
+                "id": "eb9250c1-b3d3-4f6e-b866-0ec84226118c",
+                "from": "1af1cc6d-1beb-4d2b-a927-b728d5594387",
+                "to": "8449c9f4-f865-4517-9009-54d2bea08ec1"
               }
             ]
           },

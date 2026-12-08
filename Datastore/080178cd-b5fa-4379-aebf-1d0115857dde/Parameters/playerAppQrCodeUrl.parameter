@@ -1,0 +1,8 @@
+{
+  "datastoreId": "080178cd-b5fa-4379-aebf-1d0115857dde",
+  "uuid": "01a2551d-f8f5-73cd-9a71-0e10a35244b3",
+  "key": "playerAppQrCodeUrl",
+  "type": "String",
+  "value": "",
+  "isEnvironmentVariable": true
+}

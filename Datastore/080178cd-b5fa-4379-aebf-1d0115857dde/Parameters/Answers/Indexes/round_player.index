@@ -5,5 +5,5 @@
     "player": "Ascending"
   },
   "unique": true,
-  "type": "BTree"
+  "type": "Composite"
 }
