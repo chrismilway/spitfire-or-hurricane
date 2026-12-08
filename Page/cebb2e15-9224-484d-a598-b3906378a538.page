@@ -2707,7 +2707,12 @@
                     }
                   ],
                   "record": "{\u0022displayName\u0022: null}"
-                }
+                },
+                "name": "Clear display names",
+                "position": [
+                  26,
+                  4
+                ]
               }
             ],
             "links": [
