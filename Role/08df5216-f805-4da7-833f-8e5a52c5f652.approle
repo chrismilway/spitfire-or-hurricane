@@ -7,7 +7,15 @@
   "content": {
     "appId": "6b12cc52e357f2c8a107af09",
     "description": "Plays the Spitfire or Hurricane game",
-    "permissions": [],
+    "permissions": [
+      {
+        "resourceId": "5dbdda93-3040-446b-8997-fdb2d17b5265",
+        "resourceType": "AppPage",
+        "permissions": [
+          "Read"
+        ]
+      }
+    ],
     "workspaceId": "3cc9288a-1ebc-4fd2-8007-7e7dcd9a737d",
     "resourceId": "08df5216-f805-4da7-833f-8e5a52c5f652",
     "name": "Player"

@@ -2,7 +2,7 @@
   "name": "round_player",
   "columns": {
     "roundNumber": "Ascending",
-    "playerUserId": "Ascending"
+    "player": "Ascending"
   },
   "unique": true,
   "type": "BTree"

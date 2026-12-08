@@ -514,14 +514,14 @@
                 "nodeId": "2cdf5cba-8283-47a5-b1a1-953639a419ec",
                 "key": "onClick",
                 "label": "Click",
+                "disabled": false,
+                "outputs": [],
+                "map": {},
                 "name": "Click",
                 "position": [
                   2,
                   4
-                ],
-                "disabled": false,
-                "outputs": [],
-                "map": {}
+                ]
               },
               {
                 "chunkId": "690dd633d3061d4438bd3f55",
@@ -531,7 +531,6 @@
                 "nodeId": "9e46632e-ed11-45a6-8036-d843e73f1bd1",
                 "key": "get_table_information",
                 "label": "Get Table Information",
-                "name": "Count players",
                 "inputs": [
                   {
                     "required": true,
@@ -588,6 +587,7 @@
                   "limit": 1,
                   "offset": 0
                 },
+                "name": "Count players",
                 "position": [
                   8,
                   4
@@ -601,7 +601,6 @@
                 "nodeId": "6a32ddbe-948e-4a8f-889d-cd9def4bec2a",
                 "key": "get_table_information",
                 "label": "Get Table Information",
-                "name": "Count unnamed",
                 "inputs": [
                   {
                     "required": true,
@@ -658,13 +657,14 @@
                     {
                       "field": "displayName",
                       "operator": "IS",
-                      "value": null,
-                      "caseSensitive": false
+                      "caseSensitive": false,
+                      "value": null
                     }
                   ],
                   "limit": 1,
                   "offset": 0
                 },
+                "name": "Count unnamed",
                 "position": [
                   14,
                   4
@@ -678,7 +678,6 @@
                 "nodeId": "44f1271e-9774-471c-b7b9-97b0e830c509",
                 "key": "get_table_information",
                 "label": "Get Table Information",
-                "name": "Count rounds",
                 "inputs": [
                   {
                     "required": true,
@@ -735,6 +734,7 @@
                   "limit": 1,
                   "offset": 0
                 },
+                "name": "Count rounds",
                 "position": [
                   20,
                   4
@@ -745,12 +745,12 @@
                 "nodeId": "2c142bea-2286-40f2-bc60-4305c0662f4e",
                 "key": "exclusive",
                 "label": "Exclusive",
+                "map": {},
                 "name": "Ready to start",
                 "position": [
                   26,
                   4
-                ],
-                "map": {}
+                ]
               },
               {
                 "chunkId": "6916010983242d9480bdba1e",
@@ -760,7 +760,6 @@
                 "nodeId": "09182151-ffd2-4db5-870e-23a2ef2ad632",
                 "key": "delete_table_rows_by_query",
                 "label": "Delete Table Rows By Query",
-                "name": "Clear old answers",
                 "inputs": [
                   {
                     "required": true,
@@ -777,7 +776,6 @@
                     "type": "Query"
                   }
                 ],
-                "outputs": null,
                 "map": {
                   "table": "$$Answers@eyJ0eXBlIjoidGFibGVWMyIsImRhdGFTdG9yZUlkIjoiMDgwMTc4Y2QtYjVmYS00Mzc5LWFlYmYtMWQwMTE1ODU3ZGRlIiwiaWQiOiIwMWEyNDE2ZC03ZTQ3LTcwNjgtOTQwMy04OWI3Y2MyOGNmZTIiLCJuYW1lIjoiQW5zd2VycyIsInN1YnNjcmliZVRvQ2hhbmdlcyI6dHJ1ZSwicXVlcnkiOltdLCJvZmZzZXQiOjAsImxpbWl0IjoxMDAsImlzVmlldyI6ZmFsc2V9:Answers$$",
                   "query": [
@@ -789,6 +787,7 @@
                     }
                   ]
                 },
+                "name": "Clear old answers",
                 "position": [
                   32,
                   4
@@ -802,7 +801,6 @@
                 "nodeId": "1cc05e20-fb48-4909-917a-e82d96bf6506",
                 "key": "update_table_rows_by_query",
                 "label": "Update Table Rows by Query",
-                "name": "Start game",
                 "inputs": [
                   {
                     "required": true,
@@ -845,6 +843,7 @@
                   ],
                   "record": "{\u0022status\u0022:\u0022playing\u0022,\u0022currentRound\u0022:1,\u0022revealed\u0022:false,\u0022revealedAnswer\u0022:\u0022\u0022}"
                 },
+                "name": "Start game",
                 "position": [
                   38,
                   4
@@ -858,7 +857,6 @@
                 "nodeId": "c398c0bc-5536-4622-bcad-7e2bef036be4",
                 "key": "snackbar_notification",
                 "label": "Snackbar notification",
-                "name": "Message",
                 "inputs": [
                   {
                     "required": false,
@@ -901,12 +899,12 @@
                     "type": "String"
                   }
                 ],
-                "outputs": null,
                 "map": {
                   "message": "Game started!",
                   "duration": 4000,
                   "variant": "success"
                 },
+                "name": "Message",
                 "position": [
                   44,
                   4
@@ -920,7 +918,6 @@
                 "nodeId": "4535e668-57b7-440d-b333-1dc065a641e1",
                 "key": "snackbar_notification",
                 "label": "Snackbar notification",
-                "name": "Message",
                 "inputs": [
                   {
                     "required": false,
@@ -963,12 +960,12 @@
                     "type": "String"
                   }
                 ],
-                "outputs": null,
                 "map": {
                   "message": "No players have registered yet.",
                   "duration": 4000,
                   "variant": "warning"
                 },
+                "name": "Message",
                 "position": [
                   32,
                   10
@@ -982,7 +979,6 @@
                 "nodeId": "8edb1ce8-f815-4590-8aae-24a590adedf9",
                 "key": "snackbar_notification",
                 "label": "Snackbar notification",
-                "name": "Message",
                 "inputs": [
                   {
                     "required": false,
@@ -1025,12 +1021,12 @@
                     "type": "String"
                   }
                 ],
-                "outputs": null,
                 "map": {
                   "message": "Waiting for every player to choose a display name.",
                   "duration": 4000,
                   "variant": "warning"
                 },
+                "name": "Message",
                 "position": [
                   32,
                   16
@@ -1044,7 +1040,6 @@
                 "nodeId": "548d0abb-c8d6-4cda-8bcd-f0dad0992a11",
                 "key": "snackbar_notification",
                 "label": "Snackbar notification",
-                "name": "Message",
                 "inputs": [
                   {
                     "required": false,
@@ -1087,12 +1082,12 @@
                     "type": "String"
                   }
                 ],
-                "outputs": null,
                 "map": {
                   "message": "Add some rounds to the Rounds table first.",
                   "duration": 4000,
                   "variant": "warning"
                 },
+                "name": "Message",
                 "position": [
                   32,
                   22
@@ -1714,7 +1709,7 @@
                       "andor": "AND"
                     }
                   ],
-                  "record": "{\u0022isCorrect\u0022:true}"
+                  "record": "{\u0022isCorrect\u0022:true,\u0022revealed\u0022:true}"
                 },
                 "name": "Mark correct",
                 "position": [
@@ -1777,7 +1772,7 @@
                       "andor": "AND"
                     }
                   ],
-                  "record": "{\u0022isCorrect\u0022:false}"
+                  "record": "{\u0022isCorrect\u0022:false,\u0022revealed\u0022:true}"
                 },
                 "name": "Mark wrong",
                 "position": [
@@ -2707,8 +2702,8 @@
                     {
                       "field": "id",
                       "operator": "IS NOT",
-                      "value": null,
-                      "caseSensitive": false
+                      "caseSensitive": false,
+                      "value": null
                     }
                   ],
                   "record": "{\u0022displayName\u0022: null}"
@@ -3258,6 +3253,7 @@
           "id": "5d055ddb-210e-4041-9cc3-b8f2694f7b87",
           "name": "All players named",
           "options": {
+            "displayOnError": false,
             "condition": [
               {
                 "kind": "text",
@@ -3275,8 +3271,8 @@
                     {
                       "field": "displayName",
                       "operator": "IS",
-                      "value": null,
-                      "caseSensitive": false
+                      "caseSensitive": false,
+                      "value": null
                     },
                     {
                       "field": "displayName",
@@ -3321,8 +3317,7 @@
                 "kind": "text",
                 "text": "\u0022) \u003E 0"
               }
-            ],
-            "displayOnError": false
+            ]
           },
           "slots": {
             "root": [
@@ -3340,6 +3335,7 @@
           "id": "77858a9e-d81d-437f-9cf3-f6c6c2affb23",
           "name": "Waiting for names",
           "options": {
+            "displayOnError": false,
             "condition": [
               {
                 "kind": "text",
@@ -3357,8 +3353,8 @@
                     {
                       "field": "displayName",
                       "operator": "IS",
-                      "value": null,
-                      "caseSensitive": false
+                      "caseSensitive": false,
+                      "value": null
                     },
                     {
                       "field": "displayName",
@@ -3403,8 +3399,7 @@
                 "kind": "text",
                 "text": "\u0022) \u003E 0)"
               }
-            ],
-            "displayOnError": false
+            ]
           },
           "slots": {
             "root": [
@@ -3484,10 +3479,27 @@
           "id": "bec6378f-4487-4762-b50f-29c3bdf8bd93",
           "name": "Has not answered",
           "options": {
+            "displayOnError": false,
             "condition": [
               {
                 "kind": "text",
-                "text": "Number(\u0022"
+                "text": "![\u0022true\u0022,\u00221\u0022].includes(String(\u0022"
+              },
+              {
+                "kind": "chip",
+                "chip": {
+                  "type": "context",
+                  "sourceId": "01a2416d-65b5-7052-813e-4e38c0ba6440",
+                  "sourceType": "tableV3",
+                  "key": "revealed",
+                  "kind": "boolean",
+                  "tableName": "GameState",
+                  "subchip": ""
+                }
+              },
+              {
+                "kind": "text",
+                "text": "\u0022)) \u0026\u0026 Number(\u0022"
               },
               {
                 "kind": "chip",
@@ -3505,9 +3517,9 @@
                       "caseSensitive": false
                     },
                     {
-                      "field": "roundNumber",
+                      "field": "revealed",
                       "operator": "=",
-                      "value": "$$currentRound@eyJ0eXBlIjoiY29udGV4dCIsInNvdXJjZUlkIjoiMDFhMjQxNmQtNjViNS03MDUyLTgxM2UtNGUzOGMwYmE2NDQwIiwic291cmNlVHlwZSI6InRhYmxlVjMiLCJrZXkiOiJjdXJyZW50Um91bmQiLCJraW5kIjoibnVtYmVyIiwidGFibGVOYW1lIjoiR2FtZVN0YXRlIiwic3ViY2hpcCI6IiJ9:currentRound$$",
+                      "value": false,
                       "caseSensitive": false,
                       "andor": "AND"
                     }
@@ -3526,8 +3538,7 @@
                 "kind": "text",
                 "text": "\u0022) === 0"
               }
-            ],
-            "displayOnError": false
+            ]
           },
           "slots": {
             "root": [
@@ -3551,19 +3562,19 @@
               "id": "01a2416d-6451-768b-b9b7-c4971b3090f5",
               "name": "Players",
               "subscribeToChanges": true,
-              "query": [
-                {
-                  "field": "displayName",
-                  "operator": "IS NOT",
-                  "value": null,
-                  "caseSensitive": false
-                }
-              ],
               "offset": 0,
               "limit": 500,
               "isView": false,
               "orderColumn": "created",
-              "orderBy": "asc"
+              "orderBy": "asc",
+              "query": [
+                {
+                  "field": "displayName",
+                  "operator": "IS NOT",
+                  "caseSensitive": false,
+                  "value": null
+                }
+              ]
             },
             "display": "block",
             "columns": {
@@ -3625,10 +3636,27 @@
           "id": "9d8f0d2b-4304-47ee-a6bf-03c546ae1386",
           "name": "All players answered",
           "options": {
+            "displayOnError": false,
             "condition": [
               {
                 "kind": "text",
-                "text": "Number(\u0022"
+                "text": "[\u0022true\u0022,\u00221\u0022].includes(String(\u0022"
+              },
+              {
+                "kind": "chip",
+                "chip": {
+                  "type": "context",
+                  "sourceId": "01a2416d-65b5-7052-813e-4e38c0ba6440",
+                  "sourceType": "tableV3",
+                  "key": "revealed",
+                  "kind": "boolean",
+                  "tableName": "GameState",
+                  "subchip": ""
+                }
+              },
+              {
+                "kind": "text",
+                "text": "\u0022)) || (Number(\u0022"
               },
               {
                 "kind": "chip",
@@ -3642,8 +3670,8 @@
                     {
                       "field": "displayName",
                       "operator": "IS NOT",
-                      "value": null,
-                      "caseSensitive": false
+                      "caseSensitive": false,
+                      "value": null
                     },
                     {
                       "field": "displayName",
@@ -3676,16 +3704,15 @@
                   "subscribeToChanges": true,
                   "query": [
                     {
-                      "field": "roundNumber",
+                      "field": "revealed",
                       "operator": "=",
-                      "value": "$$currentRound@eyJ0eXBlIjoiY29udGV4dCIsInNvdXJjZUlkIjoiMDFhMjQxNmQtNjViNS03MDUyLTgxM2UtNGUzOGMwYmE2NDQwIiwic291cmNlVHlwZSI6InRhYmxlVjMiLCJrZXkiOiJjdXJyZW50Um91bmQiLCJraW5kIjoibnVtYmVyIiwidGFibGVOYW1lIjoiR2FtZVN0YXRlIiwic3ViY2hpcCI6IiJ9:currentRound$$",
+                      "value": false,
                       "caseSensitive": false
                     }
                   ],
                   "offset": 0,
                   "limit": 500,
                   "isView": false,
-                  "queryAbortIfUnresolved": true,
                   "subChip": {
                     "jsonPath": "$.rows.length",
                     "type": "Number"
@@ -3708,8 +3735,8 @@
                     {
                       "field": "displayName",
                       "operator": "IS NOT",
-                      "value": null,
-                      "caseSensitive": false
+                      "caseSensitive": false,
+                      "value": null
                     },
                     {
                       "field": "displayName",
@@ -3730,10 +3757,9 @@
               },
               {
                 "kind": "text",
-                "text": "\u0022)"
+                "text": "\u0022))"
               }
-            ],
-            "displayOnError": false
+            ]
           },
           "slots": {
             "root": [

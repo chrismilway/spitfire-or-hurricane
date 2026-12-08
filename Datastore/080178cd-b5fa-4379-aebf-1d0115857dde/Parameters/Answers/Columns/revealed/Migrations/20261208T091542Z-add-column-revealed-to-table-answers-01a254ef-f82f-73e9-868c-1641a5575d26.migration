@@ -1,0 +1,9 @@
+{
+  "revisionId": "01a254ef-f82f-73e9-868c-1641a5575d26",
+  "tableName": "01a2416d-7e47-7068-9403-89b7cc28cfe2",
+  "created": "2026-12-08T09:15:42Z",
+  "upSql": "ALTER TABLE \u006001a2416d-7e47-7068-9403-89b7cc28cfe2\u0060 ADD COLUMN IF NOT EXISTS \u0060revealed\u0060 BOOLEAN NULL;\n",
+  "upFriendlyName": "Add column \u0060revealed\u0060 to table \u0060Answers\u0060",
+  "downSql": "ALTER TABLE \u006001a2416d-7e47-7068-9403-89b7cc28cfe2\u0060 DROP COLUMN IF EXISTS \u0060revealed\u0060;",
+  "downFriendlyName": "Drop column \u0060revealed\u0060 from table \u0060Answers\u0060"
+}

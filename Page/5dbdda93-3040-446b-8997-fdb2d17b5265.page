@@ -871,7 +871,8 @@
                 {
                   "field": "displayName",
                   "operator": "IS NOT",
-                  "caseSensitive": false
+                  "caseSensitive": false,
+                  "value": null
                 },
                 {
                   "field": "displayName",
@@ -1453,7 +1454,7 @@
             "label": [
               {
                 "kind": "text",
-                "text": "Player id"
+                "text": ""
               }
             ],
             "fieldType": "text",

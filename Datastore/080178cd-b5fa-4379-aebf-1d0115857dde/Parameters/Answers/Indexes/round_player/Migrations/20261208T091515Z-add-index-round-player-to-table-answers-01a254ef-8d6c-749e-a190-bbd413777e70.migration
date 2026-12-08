@@ -1,0 +1,9 @@
+{
+  "revisionId": "01a254ef-8d6c-749e-a190-bbd413777e70",
+  "tableName": "01a2416d-7e47-7068-9403-89b7cc28cfe2",
+  "created": "2026-12-08T09:15:15Z",
+  "upSql": "CREATE UNIQUE INDEX IF NOT EXISTS  \u0060round_player\u0060 ON \u006001a2416d-7e47-7068-9403-89b7cc28cfe2\u0060 (roundNumber ASC,player ASC) USING BTREE;",
+  "upFriendlyName": "Add index \u0060round_player\u0060 to table \u0060Answers\u0060",
+  "downSql": "DROP INDEX IF EXISTS \u0060round_player\u0060 ON \u006001a2416d-7e47-7068-9403-89b7cc28cfe2\u0060",
+  "downFriendlyName": "Drop index \u0060round_player\u0060 from table \u0060Answers\u0060"
+}
